@@ -1,4 +1,4 @@
-var encodeUTF8 = require('./encodeUTF8.cjs');
+var encodeUTF8 = require('./encode-utf8.cjs');
 
 var hasIterator = typeof Symbol !== 'undefined' && Symbol.asyncIterator;
 

@@ -1,7 +1,7 @@
 const Pinkie = require('pinkie-promise');
 const assert = require('assert');
 const newlineIterator = require('newline-async-iterator');
-const stringIterator = require('../lib/stringIterator.cjs');
+const stringIterator = require('../lib/string-iterator.cjs');
 
 describe('exports .cjs', () => {
   (() => {

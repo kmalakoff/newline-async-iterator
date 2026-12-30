@@ -1,7 +1,7 @@
 import assert from 'assert';
 import newlineIterator from 'newline-async-iterator';
 import Pinkie from 'pinkie-promise';
-import stringIterator from '../lib/stringIterator.ts';
+import stringIterator from '../lib/string-iterator.ts';
 
 describe('exports .mjs', () => {
   (() => {

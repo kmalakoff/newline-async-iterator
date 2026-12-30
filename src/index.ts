@@ -1,4 +1,4 @@
-import createUTF8Decoder from './decodeUTF8.ts';
+import createUTF8Decoder from './decode-utf8.ts';
 
 const REGEX_NEW_LINE = /\r?\n|\r/g;
 

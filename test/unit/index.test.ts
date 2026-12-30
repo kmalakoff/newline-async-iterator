@@ -1,8 +1,8 @@
 import assert from 'assert';
 import newlineIterator from 'newline-async-iterator';
 import Pinkie from 'pinkie-promise';
-import chunkIterator, { encodeUTF8 } from '../lib/chunkIterator.ts';
-import stringIterator from '../lib/stringIterator.ts';
+import chunkIterator, { encodeUTF8 } from '../lib/chunk-iterator.ts';
+import stringIterator from '../lib/string-iterator.ts';
 
 const hasAsyncIterable = typeof Symbol !== 'undefined' && Symbol.asyncIterator !== undefined;
 

@@ -1,5 +1,5 @@
 const Pinkie = require('pinkie-promise');
-const stringIterator = require('../lib/stringIterator.cjs');
+const stringIterator = require('../lib/string-iterator.cjs');
 
 const assert = require('assert');
 
